@@ -1,0 +1,71 @@
+body{
+    background-color: #cdb4db;
+}
+.to-do-list{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 100px;
+}
+h1{
+    font-size: 50px;
+}
+button{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.add-button{
+    background-color: hsl(120, 94%, 46%);
+    border-radius: 5px;
+}
+
+.add-button:hover{
+    background-color: hsl(120, 94%, 36%);
+}
+.delete-btn{
+    background-color: hsl(0, 94%, 46%);
+}
+.delete-btn:hover{
+background-color: hsl(0, 94%, 36%);
+}
+.move-btn{
+    background-color: hsl(201, 94%, 46%);
+}
+.move-btn:hover{
+    background-color: hsl(201, 94%, 36%);
+}
+input[type="text"]{
+    font-size: 15px;
+    padding: 10px;
+    border: 2px solid hsla(0, 0%, 80%, 0.5);
+    border-radius: 5px;
+    color: hsla(0, 0%, 0%, 0.5);
+}
+ol{
+    padding: 0;
+}
+li{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px;
+    background-color: hsl(0,0%,97%);
+    margin-bottom: 10px;
+    border: 3px solid hsla(0, 0%, 85%, 0.75);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex: 1;
+}
+.delete-btn, .move-btn{
+    padding: 8px 12px;
+    font-size: 18px;
+    margin-left: 12px;
+}
